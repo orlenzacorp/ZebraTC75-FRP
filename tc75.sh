@@ -5,7 +5,7 @@ while true; do
     fastboot oem unlock zebra_atlas &&
     fastboot erase config &&
     fastboot erase userdata &&
-    fastboot reboot
+    fastboot reboot &&
     echo "Done! Plug in the next device..."
     sleep 3
 done
